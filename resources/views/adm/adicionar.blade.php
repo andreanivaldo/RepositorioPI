@@ -97,5 +97,5 @@
   <a href="https://wa.me/557131864000" class="whatsapp-btn" target="_blank" title="Fale conosco pelo WhatsApp">
     <i class="bi bi-whatsapp"></i>
   </a>
-  @Vite(['resources/js/adicionar.js', 'resources/js/funcoes.js'])
+  @Vite(['resources/js/adicionar.js'])
 </x-layout>
